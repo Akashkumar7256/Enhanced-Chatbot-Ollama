@@ -1,8 +1,11 @@
-langchain-openai
 langchain
-python-dotenv
-langchain_community
-langchain_core
+langchain-community
+langchain-core
+langchain-text-splitters
 streamlit
-OpenAI
-Ollama 
+faiss-cpu
+pypdf
+pdfplumber
+python-docx
+openpyxl
+pandas

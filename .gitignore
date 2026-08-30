@@ -1,5 +1,7 @@
-.env
 __pycache__/
 *.pyc
-.streamlit/
 venv/
+.streamlit/
+faiss_index/
+.DS_Store
+Thumbs.db
